@@ -1,0 +1,50 @@
+.details-container {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+  color: white;
+  background: #111;
+  min-height: 100vh;
+  position: relative;
+}
+
+.details-container img {
+  width: 350px;
+  border-radius: 12px;
+}
+
+.details-info {
+  max-width: 700px;
+}
+
+.details-info h1 {
+  margin-bottom: 20px;
+}
+
+.details-info p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.back-button {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  background: #ffcc00;
+  color: black;
+
+  padding: 10px 20px;
+
+  border-radius: 8px;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.back-button:hover {
+  transform: scale(1.05);
+}
