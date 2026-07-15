@@ -1,9 +1,13 @@
+import { Link } from "react-router-dom";
+
 import "../styles/Header.css";
 
 function Header({ search, setSearch }) {
   return (
     <header className="header">
-      <h1>Catálogo de Filmes</h1>
+      <Link to="/" className="logo">
+        🎬 Catálogo de Filmes
+      </Link>
 
       <input
         type="text"
@@ -11,6 +15,10 @@ function Header({ search, setSearch }) {
         value={search}
         onChange={(e) => setSearch(e.target.value)}
       />
+
+      <Link to="/favorites" className="favorites-btn">
+        ❤️ Meus Favoritos
+      </Link>
     </header>
   );
 }

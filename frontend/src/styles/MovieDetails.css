@@ -48,3 +48,39 @@
 .back-button:hover {
   transform: scale(1.05);
 }
+
+.favorite-button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #e50914;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.favorite-button:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+
+.favorite-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.details-error {
+  margin-top: 15px;
+  color: #ff6b6b;
+  font-weight: bold;
+}
+
+.details-message {
+  min-height: 100vh;
+  padding: 40px;
+  background-color: #111;
+  color: white;
+}
